@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pokémamones</title>
+  <style>
+    body {
+      background-color: #7c7c53;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: white;
+      font-size: 36px;
+      margin-bottom: 30px;
+    }
+
+    ul.pokemon-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    li.card {
+      border: 2px solid #000;
+      border-radius: 12px;
+      padding: 15px;
+      width: 250px;
+      text-align: center;
+      box-shadow: 3px 3px 8px rgba(0,0,0,0.2);
+      color: white;
+    }
+
+    .card img {
+      width: 150px;
+      margin-bottom: 10px;
+    }
+
+    .card button {
+      font-size: 18px;
+      padding: 5px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    /* Colores personalizados para cada carta */
+    li.card:nth-child(1) { background-color: #f5cc00; }
+    li.card:nth-child(2) { background-color: #73c373; }
+    li.card:nth-child(3) { background-color: #ff6f61; }
+    li.card:nth-child(4) { background-color: #ff9d00; }
+    li.card:nth-child(5) { background-color: #a885d8; }
+  </style>
+</head>
+<body>
+
+  <h1>Pokémon</h1>
+  <ul class="pokemon-list">
+    <li class="card">
+      <h2>Pikachu</h2>
+      <img src="pikachu.png" alt="Pikachu">
+      <button onclick="document.getElementById('pikachu-audio').play()">🎵 Escuchar</button>
+      <audio id="pikachu-audio" src="https://play.pokemonshowdown.com/audio/cries/pikachu.ogg"></audio>
+    </li>
+
+    <li class="card">
+      <h2>Bulbasaur</h2>
+      <img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/001.png" alt="Bulbasaur">
+      <button onclick="document.getElementById('bulbasaur-audio').play()">🎵 Escuchar</button>
+      <audio id="bulbasaur-audio" src="sonidobulbasur.mp3"></audio>
+    </li>
+
+    <li class="card">
+      <h2>Charmander</h2>
+      <img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/004.png" alt="Charmander">
+      <button onclick="document.getElementById('charmander-audio').play()">🎵 Escuchar</button>
+      <audio id="charmander-audio" src="sonidodecharmander.mp3"></audio>
+    </li>
+
+    <li class="card">
+      <h2>Charizard</h2>
+      <img src="charizard.png" alt="Charizard">
+      <button onclick="document.getElementById('charizard-audio').play()">🎵 Escuchar</button>
+      <audio id="charizard-audio" src="sonidodecharizard.mp3"></audio>
+    </li>
+
+    <li class="card">
+      <h2>Mewtwo</h2>
+      <img src="mewtwo.png" alt="Mewtwo">
+      <button onclick="document.getElementById('mewtwo-audio').play()">🎵 Escuchar</button>
+      <audio id="mewtwo-audio" src="sonidodemewtwo.mp3"></audio>
+    </li>
+  </ul>
+
+</body>
+</html>
